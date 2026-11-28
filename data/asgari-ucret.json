@@ -1,0 +1,87 @@
+{
+  "id": "asgari-ucret",
+  "kind": "param",
+  "title": "Asgari ücret (aylık, 30 gün)",
+  "version": "202611281200",
+  "updatedAt": "2026-11-28T12:00:00+03:00",
+  "source": "Asgari Ücret Tespit Komisyonu kararları; ÇSGB duyuruları",
+  "nextExpectedUpdate": "2027-01-01",
+  "sourceUrl": "https://www.csgb.gov.tr/",
+  "periods": [
+    {
+      "from": "2020-01-01",
+      "value": {
+        "brut": 2943.0
+      },
+      "verified": true,
+      "to": "2020-12-31"
+    },
+    {
+      "from": "2021-01-01",
+      "value": {
+        "brut": 3577.5
+      },
+      "verified": true,
+      "to": "2021-12-31"
+    },
+    {
+      "from": "2022-01-01",
+      "value": {
+        "brut": 5004.0
+      },
+      "verified": true,
+      "to": "2022-06-30"
+    },
+    {
+      "from": "2022-07-01",
+      "value": {
+        "brut": 6471.0
+      },
+      "verified": true,
+      "to": "2022-12-31"
+    },
+    {
+      "from": "2023-01-01",
+      "value": {
+        "brut": 10008.0
+      },
+      "verified": true,
+      "to": "2023-06-30"
+    },
+    {
+      "from": "2023-07-01",
+      "value": {
+        "brut": 13414.5
+      },
+      "verified": true,
+      "to": "2023-12-31"
+    },
+    {
+      "from": "2024-01-01",
+      "value": {
+        "brut": 20002.5,
+        "net": 17002.12
+      },
+      "verified": true,
+      "to": "2024-12-31"
+    },
+    {
+      "from": "2025-01-01",
+      "value": {
+        "brut": 26005.5,
+        "net": 22104.67
+      },
+      "verified": true,
+      "to": "2025-12-31"
+    },
+    {
+      "from": "2026-01-01",
+      "value": {
+        "brut": 33030.0,
+        "net": 28075.5
+      },
+      "verified": true,
+      "to": "2026-12-31"
+    }
+  ]
+}

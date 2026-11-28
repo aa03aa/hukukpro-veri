@@ -1,0 +1,464 @@
+{
+  "id": "aaut",
+  "kind": "param",
+  "title": "Avukatlık Asgari Ücret Tarifesi (AAÜT)",
+  "version": "202611281818",
+  "updatedAt": "2026-11-28T18:18:48+03:00",
+  "source": "TBB AAÜT (2026-2027: RG 03.11.2026, 33419)",
+  "nextExpectedUpdate": "2027-11-15",
+  "sourceUrl": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261103-3-1.pdf",
+  "notes": "Tarife yayımı tarihinde yürürlüğe girer (m.24). Ücret takdirinde hüküm/hukuki yardımın tamamlandığı tarihteki tarife esas alınır (m.21).",
+  "periods": [
+    {
+      "from": "2025-11-04",
+      "value": {
+        "nispi": [
+          {
+            "upTo": 600000,
+            "rate": 16
+          },
+          {
+            "upTo": 1200000,
+            "rate": 15
+          },
+          {
+            "upTo": 2400000,
+            "rate": 14
+          },
+          {
+            "upTo": 3600000,
+            "rate": 13
+          },
+          {
+            "upTo": 5400000,
+            "rate": 11
+          },
+          {
+            "upTo": 7800000,
+            "rate": 8
+          },
+          {
+            "upTo": 10800000,
+            "rate": 5
+          },
+          {
+            "upTo": 14400000,
+            "rate": 3
+          },
+          {
+            "upTo": 18600000,
+            "rate": 2
+          },
+          {
+            "upTo": null,
+            "rate": 1
+          }
+        ],
+        "icraMaktuEsik": 56250.0,
+        "arabuluculukMaktuEsik": 50000.0,
+        "maktu": {
+          "icraDairesi": {
+            "label": "İcra dairelerinde yapılan takipler",
+            "tutar": 9000
+          },
+          "icraMahkemesi": {
+            "label": "İcra mahkemelerinde takip edilen işler",
+            "tutar": 11000
+          },
+          "icraMahkemesiDurusmali": {
+            "label": "İcra mahkemelerinde dava ve duruşmalı işler",
+            "tutar": 18000
+          },
+          "tahliyeIcra": {
+            "label": "Tahliyeye ilişkin icra takipleri",
+            "tutar": 20000
+          },
+          "icraCeza": {
+            "label": "İcra mahkemelerinde ceza işleri",
+            "tutar": 15000
+          },
+          "cocukTeslim": {
+            "label": "Çocuk teslimi / kişisel ilişki ilamlarına muhalefet",
+            "tutar": 16000
+          },
+          "sorusturma": {
+            "label": "Ceza soruşturma evresi",
+            "tutar": 11000
+          },
+          "sulhHukuk": {
+            "label": "Sulh hukuk mahkemeleri",
+            "tutar": 30000
+          },
+          "sulhCeza": {
+            "label": "Sulh ceza hakimlikleri / infaz hakimlikleri",
+            "tutar": 18000
+          },
+          "asliye": {
+            "label": "Asliye mahkemeleri",
+            "tutar": 45000
+          },
+          "tuketici": {
+            "label": "Tüketici mahkemeleri",
+            "tutar": 22500
+          },
+          "fsmh": {
+            "label": "Fikri ve sınai haklar mahkemeleri",
+            "tutar": 55000
+          },
+          "agirCeza": {
+            "label": "Ağır ceza mahkemeleri",
+            "tutar": 65000
+          },
+          "cocuk": {
+            "label": "Çocuk mahkemeleri",
+            "tutar": 45000
+          },
+          "cocukAgirCeza": {
+            "label": "Çocuk ağır ceza mahkemeleri",
+            "tutar": 65000
+          },
+          "disiplin": {
+            "label": "Askerlik K. disiplin kurulları",
+            "tutar": 27000
+          },
+          "idareDurusmasiz": {
+            "label": "İdare ve vergi mahkemeleri (duruşmasız)",
+            "tutar": 30000
+          },
+          "idareDurusmali": {
+            "label": "İdare ve vergi mahkemeleri (duruşmalı)",
+            "tutar": 40000
+          },
+          "bamIlkDerece": {
+            "label": "BAM/BİM ilk derece davalar",
+            "tutar": 35000
+          },
+          "bamTekDurusma": {
+            "label": "BAM/BİM istinaf — bir duruşmalı",
+            "tutar": 22000
+          },
+          "bamCokDurusma": {
+            "label": "BAM/BİM istinaf — birden fazla duruşma / keşif",
+            "tutar": 42000
+          },
+          "sayistayDurusmasiz": {
+            "label": "Sayıştay hesap yargılaması (duruşmasız)",
+            "tutar": 34000
+          },
+          "sayistayDurusmali": {
+            "label": "Sayıştay hesap yargılaması (duruşmalı)",
+            "tutar": 65000
+          },
+          "yargitayIlkDerece": {
+            "label": "Yargıtay ilk derece davalar",
+            "tutar": 65000
+          },
+          "danistayDurusmasiz": {
+            "label": "Danıştay ilk derece (duruşmasız)",
+            "tutar": 40000
+          },
+          "danistayDurusmali": {
+            "label": "Danıştay ilk derece (duruşmalı)",
+            "tutar": 65000
+          },
+          "temyizDurusma": {
+            "label": "Yargıtay/Danıştay/Sayıştay temyiz duruşması",
+            "tutar": 40000
+          },
+          "uyusmazlik": {
+            "label": "Uyuşmazlık Mahkemesi",
+            "tutar": 40000
+          },
+          "aymYuceDivan": {
+            "label": "AYM — Yüce Divan",
+            "tutar": 120000
+          },
+          "aymBireyselDurusmasiz": {
+            "label": "AYM bireysel başvuru (duruşmasız)",
+            "tutar": 40000
+          },
+          "aymBireyselDurusmali": {
+            "label": "AYM bireysel başvuru (duruşmalı)",
+            "tutar": 80000
+          },
+          "aymDiger": {
+            "label": "AYM — diğer dava ve işler",
+            "tutar": 90000
+          },
+          "ihtiyatiDurusmasiz": {
+            "label": "İhtiyati haciz/tedbir, delil tespiti (duruşmasız)",
+            "tutar": 10000
+          },
+          "ihtiyatiDurusmali": {
+            "label": "İhtiyati haciz/tedbir, delil tespiti (duruşmalı)",
+            "tutar": 12500
+          },
+          "ortaklikSatis": {
+            "label": "Ortaklığın giderilmesi — satış memurluğu işleri",
+            "tutar": 18000
+          },
+          "ortaklikGiderilmesi": {
+            "label": "Ortaklığın giderilmesi ve taksim davaları",
+            "tutar": 40000
+          },
+          "vergiDurusmasiz": {
+            "label": "Vergi mahkemeleri (duruşmasız, 2. kısım 1. bölüm)",
+            "tutar": 30000
+          },
+          "vergiDurusmali": {
+            "label": "Vergi mahkemeleri (duruşmalı, 2. kısım 1. bölüm)",
+            "tutar": 40000
+          },
+          "krediUyarlama": {
+            "label": "Tüketici mah. kredi taksiti/faiz uyarlama davaları",
+            "tutar": 20000
+          },
+          "arabuluculukAnlasmama": {
+            "label": "Arabuluculuk anlaşmazlıkla sonuçlanırsa (taraf vekili)",
+            "tutar": 8000
+          },
+          "dilekce": {
+            "label": "Dilekçe, ihtarname, ihbarname, protesto",
+            "tutar": 6000
+          },
+          "kiraSozlesmesi": {
+            "label": "Kira sözleşmesi hazırlanması",
+            "tutar": 8000
+          },
+          "buroDanisma": {
+            "label": "Büroda sözlü danışma (ilk saat)",
+            "tutar": 4000
+          }
+        }
+      },
+      "verified": true,
+      "to": "2026-11-02",
+      "source": "RG 04.11.2025 ekleri"
+    },
+    {
+      "from": "2026-11-03",
+      "value": {
+        "nispi": [
+          {
+            "upTo": 800000,
+            "rate": 16
+          },
+          {
+            "upTo": 1600000,
+            "rate": 15
+          },
+          {
+            "upTo": 3200000,
+            "rate": 14
+          },
+          {
+            "upTo": 4800000,
+            "rate": 13
+          },
+          {
+            "upTo": 7200000,
+            "rate": 11
+          },
+          {
+            "upTo": 10400000,
+            "rate": 8
+          },
+          {
+            "upTo": 14400000,
+            "rate": 5
+          },
+          {
+            "upTo": 19200000,
+            "rate": 3
+          },
+          {
+            "upTo": 24800000,
+            "rate": 2
+          },
+          {
+            "upTo": null,
+            "rate": 1
+          }
+        ],
+        "icraMaktuEsik": 78125.0,
+        "arabuluculukMaktuEsik": 62500.0,
+        "maktu": {
+          "icraDairesi": {
+            "label": "İcra dairelerinde yapılan takipler",
+            "tutar": 12500
+          },
+          "icraMahkemesi": {
+            "label": "İcra mahkemelerinde takip edilen işler",
+            "tutar": 15000
+          },
+          "icraMahkemesiDurusmali": {
+            "label": "İcra mahkemelerinde dava ve duruşmalı işler",
+            "tutar": 23000
+          },
+          "tahliyeIcra": {
+            "label": "Tahliyeye ilişkin icra takipleri",
+            "tutar": 26000
+          },
+          "icraCeza": {
+            "label": "İcra mahkemelerinde ceza işleri",
+            "tutar": 20000
+          },
+          "cocukTeslim": {
+            "label": "Çocuk teslimi / kişisel ilişki ilamlarına muhalefet",
+            "tutar": 21000
+          },
+          "sorusturma": {
+            "label": "Ceza soruşturma evresi",
+            "tutar": 15000
+          },
+          "sulhHukuk": {
+            "label": "Sulh hukuk mahkemeleri",
+            "tutar": 40000
+          },
+          "sulhCeza": {
+            "label": "Sulh ceza hakimlikleri / infaz hakimlikleri",
+            "tutar": 23000
+          },
+          "asliye": {
+            "label": "Asliye mahkemeleri",
+            "tutar": 62000
+          },
+          "tuketici": {
+            "label": "Tüketici mahkemeleri",
+            "tutar": 30000
+          },
+          "fsmh": {
+            "label": "Fikri ve sınai haklar mahkemeleri",
+            "tutar": 70000
+          },
+          "agirCeza": {
+            "label": "Ağır ceza mahkemeleri",
+            "tutar": 86000
+          },
+          "cocuk": {
+            "label": "Çocuk mahkemeleri",
+            "tutar": 62000
+          },
+          "cocukAgirCeza": {
+            "label": "Çocuk ağır ceza mahkemeleri",
+            "tutar": 86000
+          },
+          "disiplin": {
+            "label": "Askerlik K. disiplin kurulları",
+            "tutar": 34000
+          },
+          "idareDurusmasiz": {
+            "label": "İdare ve vergi mahkemeleri (duruşmasız)",
+            "tutar": 40000
+          },
+          "idareDurusmali": {
+            "label": "İdare ve vergi mahkemeleri (duruşmalı)",
+            "tutar": 52000
+          },
+          "bamIlkDerece": {
+            "label": "BAM/BİM ilk derece davalar",
+            "tutar": 45000
+          },
+          "bamTekDurusma": {
+            "label": "BAM/BİM istinaf — bir duruşmalı",
+            "tutar": 28000
+          },
+          "bamCokDurusma": {
+            "label": "BAM/BİM istinaf — birden fazla duruşma / keşif",
+            "tutar": 55000
+          },
+          "sayistayDurusmasiz": {
+            "label": "Sayıştay hesap yargılaması (duruşmasız)",
+            "tutar": 44000
+          },
+          "sayistayDurusmali": {
+            "label": "Sayıştay hesap yargılaması (duruşmalı)",
+            "tutar": 84000
+          },
+          "yargitayIlkDerece": {
+            "label": "Yargıtay ilk derece davalar",
+            "tutar": 85000
+          },
+          "danistayDurusmasiz": {
+            "label": "Danıştay ilk derece (duruşmasız)",
+            "tutar": 50000
+          },
+          "danistayDurusmali": {
+            "label": "Danıştay ilk derece (duruşmalı)",
+            "tutar": 80000
+          },
+          "temyizDurusma": {
+            "label": "Yargıtay/Danıştay/Sayıştay temyiz duruşması",
+            "tutar": 50000
+          },
+          "uyusmazlik": {
+            "label": "Uyuşmazlık Mahkemesi",
+            "tutar": 50000
+          },
+          "aymYuceDivan": {
+            "label": "AYM — Yüce Divan",
+            "tutar": 150000
+          },
+          "aymBireyselDurusmasiz": {
+            "label": "AYM bireysel başvuru (duruşmasız)",
+            "tutar": 55000
+          },
+          "aymBireyselDurusmali": {
+            "label": "AYM bireysel başvuru (duruşmalı)",
+            "tutar": 100000
+          },
+          "aymDiger": {
+            "label": "AYM — diğer dava ve işler",
+            "tutar": 115000
+          },
+          "ihtiyatiDurusmasiz": {
+            "label": "İhtiyati haciz/tedbir, delil tespiti (duruşmasız)",
+            "tutar": 13000
+          },
+          "ihtiyatiDurusmali": {
+            "label": "İhtiyati haciz/tedbir, delil tespiti (duruşmalı)",
+            "tutar": 16000
+          },
+          "ortaklikSatis": {
+            "label": "Ortaklığın giderilmesi — satış memurluğu işleri",
+            "tutar": 25000
+          },
+          "ortaklikGiderilmesi": {
+            "label": "Ortaklığın giderilmesi ve taksim davaları",
+            "tutar": 52000
+          },
+          "vergiDurusmasiz": {
+            "label": "Vergi mahkemeleri (duruşmasız, 2. kısım 1. bölüm)",
+            "tutar": 40000
+          },
+          "vergiDurusmali": {
+            "label": "Vergi mahkemeleri (duruşmalı, 2. kısım 1. bölüm)",
+            "tutar": 52000
+          },
+          "krediUyarlama": {
+            "label": "Tüketici mah. kredi taksiti/faiz uyarlama davaları",
+            "tutar": 26000
+          },
+          "arabuluculukAnlasmama": {
+            "label": "Arabuluculuk anlaşmazlıkla sonuçlanırsa (taraf vekili)",
+            "tutar": 10000
+          },
+          "dilekce": {
+            "label": "Dilekçe, ihtarname, ihbarname, protesto",
+            "tutar": 7500
+          },
+          "kiraSozlesmesi": {
+            "label": "Kira sözleşmesi hazırlanması",
+            "tutar": 10000
+          },
+          "buroDanisma": {
+            "label": "Büroda sözlü danışma (ilk saat)",
+            "tutar": 5500
+          }
+        }
+      },
+      "verified": true,
+      "source": "RG 03.11.2026/33419 ekleri"
+    }
+  ]
+}

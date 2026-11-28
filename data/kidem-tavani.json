@@ -1,0 +1,96 @@
+{
+  "id": "kidem-tavani",
+  "kind": "param",
+  "title": "Kıdem tazminatı tavanı",
+  "version": "202611281200",
+  "updatedAt": "2026-11-28T12:00:00+03:00",
+  "source": "Hazine ve Maliye Bakanlığı Mali ve Sosyal Haklar Genelgeleri",
+  "nextExpectedUpdate": "2027-01-15",
+  "notes": "Tavan her yıl Ocak ve Temmuz'da memur maaş katsayısındaki artışa göre değişir. İş akdinin sona erdiği tarihteki tavan uygulanır.",
+  "periods": [
+    {
+      "from": "2020-01-01",
+      "value": 6730.15,
+      "verified": true,
+      "to": "2020-06-30"
+    },
+    {
+      "from": "2020-07-01",
+      "value": 7117.17,
+      "verified": true,
+      "to": "2020-12-31"
+    },
+    {
+      "from": "2021-01-01",
+      "value": 7638.96,
+      "verified": true,
+      "to": "2021-06-30"
+    },
+    {
+      "from": "2021-07-01",
+      "value": 8284.51,
+      "verified": true,
+      "to": "2021-12-31"
+    },
+    {
+      "from": "2022-01-01",
+      "value": 10848.59,
+      "verified": true,
+      "to": "2022-06-30"
+    },
+    {
+      "from": "2022-07-01",
+      "value": 15371.4,
+      "verified": true,
+      "to": "2022-12-31"
+    },
+    {
+      "from": "2023-01-01",
+      "value": 19982.83,
+      "verified": true,
+      "to": "2023-06-30"
+    },
+    {
+      "from": "2023-07-01",
+      "value": 23489.83,
+      "verified": true,
+      "to": "2023-12-31"
+    },
+    {
+      "from": "2024-01-01",
+      "value": 35058.58,
+      "verified": true,
+      "to": "2024-06-30"
+    },
+    {
+      "from": "2024-07-01",
+      "value": 41828.42,
+      "verified": true,
+      "to": "2024-12-31"
+    },
+    {
+      "from": "2025-01-01",
+      "value": 46655.43,
+      "verified": true,
+      "to": "2025-06-30"
+    },
+    {
+      "from": "2025-07-01",
+      "value": 53919.68,
+      "verified": true,
+      "to": "2025-12-31"
+    },
+    {
+      "from": "2026-01-01",
+      "value": 64948.77,
+      "verified": true,
+      "to": "2026-06-30"
+    },
+    {
+      "from": "2026-07-01",
+      "value": 73729.87,
+      "verified": true,
+      "to": "2026-12-31"
+    }
+  ]
+}

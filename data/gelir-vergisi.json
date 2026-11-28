@@ -1,0 +1,165 @@
+{
+  "id": "gelir-vergisi",
+  "kind": "param",
+  "title": "Gelir vergisi tarifesi (GVK m.103)",
+  "version": "202611281200",
+  "updatedAt": "2026-11-28T12:00:00+03:00",
+  "source": "Gelir Vergisi Genel Tebliğleri (2026: Seri No 332, RG 31.12.2025 5. mük.)",
+  "nextExpectedUpdate": "2027-01-01",
+  "notes": "Dilim üst sınırları kümülatif yıllık matrahtır. 'ucret' ücret gelirleri, 'diger' ücret dışı gelirler içindir.",
+  "periods": [
+    {
+      "from": "2024-01-01",
+      "value": {
+        "ucret": [
+          {
+            "upTo": 110000,
+            "rate": 15
+          },
+          {
+            "upTo": 230000,
+            "rate": 20
+          },
+          {
+            "upTo": 870000,
+            "rate": 27
+          },
+          {
+            "upTo": 3000000,
+            "rate": 35
+          },
+          {
+            "upTo": null,
+            "rate": 40
+          }
+        ],
+        "diger": [
+          {
+            "upTo": 110000,
+            "rate": 15
+          },
+          {
+            "upTo": 230000,
+            "rate": 20
+          },
+          {
+            "upTo": 580000,
+            "rate": 27
+          },
+          {
+            "upTo": 3000000,
+            "rate": 35
+          },
+          {
+            "upTo": null,
+            "rate": 40
+          }
+        ]
+      },
+      "verified": true,
+      "to": "2024-12-31"
+    },
+    {
+      "from": "2025-01-01",
+      "value": {
+        "ucret": [
+          {
+            "upTo": 158000,
+            "rate": 15
+          },
+          {
+            "upTo": 330000,
+            "rate": 20
+          },
+          {
+            "upTo": 1200000,
+            "rate": 27
+          },
+          {
+            "upTo": 4300000,
+            "rate": 35
+          },
+          {
+            "upTo": null,
+            "rate": 40
+          }
+        ],
+        "diger": [
+          {
+            "upTo": 158000,
+            "rate": 15
+          },
+          {
+            "upTo": 330000,
+            "rate": 20
+          },
+          {
+            "upTo": 800000,
+            "rate": 27
+          },
+          {
+            "upTo": 4300000,
+            "rate": 35
+          },
+          {
+            "upTo": null,
+            "rate": 40
+          }
+        ]
+      },
+      "verified": true,
+      "to": "2025-12-31"
+    },
+    {
+      "from": "2026-01-01",
+      "value": {
+        "ucret": [
+          {
+            "upTo": 190000,
+            "rate": 15
+          },
+          {
+            "upTo": 400000,
+            "rate": 20
+          },
+          {
+            "upTo": 1500000,
+            "rate": 27
+          },
+          {
+            "upTo": 5300000,
+            "rate": 35
+          },
+          {
+            "upTo": null,
+            "rate": 40
+          }
+        ],
+        "diger": [
+          {
+            "upTo": 190000,
+            "rate": 15
+          },
+          {
+            "upTo": 400000,
+            "rate": 20
+          },
+          {
+            "upTo": 1000000,
+            "rate": 27
+          },
+          {
+            "upTo": 5300000,
+            "rate": 35
+          },
+          {
+            "upTo": null,
+            "rate": 40
+          }
+        ]
+      },
+      "verified": true,
+      "to": "2026-12-31"
+    }
+  ]
+}

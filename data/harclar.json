@@ -1,0 +1,45 @@
+{
+  "id": "harclar",
+  "kind": "param",
+  "title": "Yargı harçları (492 s. Harçlar K. (1) s. tarife)",
+  "version": "202611281200",
+  "updatedAt": "2026-11-28T12:00:00+03:00",
+  "source": "Harçlar Kanunu Genel Tebliği Seri No 98 (RG 31.12.2025, 33124 5. mük.)",
+  "nextExpectedUpdate": "2027-01-01",
+  "periods": [
+    {
+      "from": "2026-01-01",
+      "value": {
+        "basvurmaSulh": 335.2,
+        "basvurmaAsliye": 732.0,
+        "basvurmaBolgeYuksek": 1124.5,
+        "basvurmaAYM": 6024.1,
+        "kararIlamBinde": 68.31,
+        "pesinHarcOrani": 0.25,
+        "nispiAsgari": 732.0,
+        "maktuKararIlam": 732.0,
+        "nafakaBinde": 11.38,
+        "izaleSatisBinde": 11.38,
+        "taksimBinde": 4.55,
+        "istinaf": 2002.0,
+        "temyiz": 3608.5,
+        "kesif": 5188.0,
+        "vekaletSuret": 104.0,
+        "ilamSuretSayfa": 37.8,
+        "ihtiyatiKarar": 1206.0,
+        "icraBasvurma": 732.0,
+        "icraPesinBinde": 5,
+        "tahsilHaczeKadar": 4.55,
+        "tahsilHacizSonrasi": 9.1,
+        "tahsilSatis": 11.38,
+        "tahliyeTebligle": 2.27,
+        "tahliyeIcraEliyle": 4.55,
+        "cezaeviHarciYuzde": 2,
+        "hacizTeslimSatis": 1718.8,
+        "celseSulh": 411.6
+      },
+      "verified": true,
+      "to": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "gider-avansi",
+  "kind": "param",
+  "title": "Gider avansı ve bilirkişi asgari ücretleri",
+  "version": "202611281200",
+  "updatedAt": "2026-11-28T12:00:00+03:00",
+  "source": "HMK Gider Avansı Tarifesi; Bilirkişilik Asgari Ücret Tarifesi (2026)",
+  "nextExpectedUpdate": "2027-01-01",
+  "hasUnverified": true,
+  "notes": "Tebligat ve diğer işlem tutarları resmi tarife metniyle teyit edilmelidir; kullanıcı ekranda değiştirebilir.",
+  "periods": [
+    {
+      "from": "2026-01-01",
+      "value": {
+        "tebligatUcreti": 300.0,
+        "tarafBasiTebligat": 5,
+        "digerIslem": {
+          "asliye": 530.0,
+          "sulh": 530.0,
+          "is": 530.0,
+          "aile": 530.0,
+          "tuketici": 530.0,
+          "ticaret": 530.0,
+          "idare": 530.0
+        },
+        "bilirkisiAsgari": 2800.0
+      },
+      "verified": false,
+      "to": "2026-12-31",
+      "source": "Kamuya açık hesap araçlarıyla çapraz kontrol (28.11.2026)"
+    }
+  ]
+}

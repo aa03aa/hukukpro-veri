@@ -1,0 +1,269 @@
+{
+  "id": "avans-faizi",
+  "title": "TCMB avans faiz oranı (ticari işlerde temerrüt faizi — 3095 s. K. m.2/2)",
+  "notes": "Ticari işlerde temerrüt faizi, TCMB kısa vadeli avans faiz oranıdır. Oran, TCMB tebliğinin yürürlük tarihinden itibaren uygulanır.",
+  "kind": "rate",
+  "source": "TCMB — Reeskont ve Avans Faiz Oranları",
+  "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Reeskont+ve+Avans+Faiz+Oranlari",
+  "nextExpectedUpdate": "2026-12-05",
+  "periods": [
+    {
+      "from": "1990-01-01",
+      "rate": 45,
+      "verified": true
+    },
+    {
+      "from": "1990-09-20",
+      "rate": 48.25,
+      "verified": true
+    },
+    {
+      "from": "1990-11-23",
+      "rate": 50.75,
+      "verified": true
+    },
+    {
+      "from": "1991-02-15",
+      "rate": 54.5,
+      "verified": true
+    },
+    {
+      "from": "1994-01-27",
+      "rate": 65,
+      "verified": true
+    },
+    {
+      "from": "1994-04-21",
+      "rate": 98,
+      "verified": true
+    },
+    {
+      "from": "1994-07-12",
+      "rate": 85,
+      "verified": true
+    },
+    {
+      "from": "1994-07-27",
+      "rate": 75,
+      "verified": true
+    },
+    {
+      "from": "1994-10-01",
+      "rate": 64,
+      "verified": true
+    },
+    {
+      "from": "1995-06-10",
+      "rate": 60,
+      "verified": true
+    },
+    {
+      "from": "1995-08-01",
+      "rate": 57,
+      "verified": true
+    },
+    {
+      "from": "1997-08-02",
+      "rate": 80,
+      "verified": true
+    },
+    {
+      "from": "1999-12-30",
+      "rate": 70,
+      "verified": true
+    },
+    {
+      "from": "2002-05-17",
+      "rate": 64,
+      "verified": true
+    },
+    {
+      "from": "2003-06-14",
+      "rate": 57,
+      "verified": true
+    },
+    {
+      "from": "2003-10-08",
+      "rate": 48,
+      "verified": true
+    },
+    {
+      "from": "2004-06-15",
+      "rate": 42,
+      "verified": true
+    },
+    {
+      "from": "2005-01-13",
+      "rate": 35,
+      "verified": true
+    },
+    {
+      "from": "2005-05-25",
+      "rate": 30,
+      "verified": true
+    },
+    {
+      "from": "2005-12-20",
+      "rate": 25,
+      "verified": true
+    },
+    {
+      "from": "2006-12-20",
+      "rate": 29,
+      "verified": true
+    },
+    {
+      "from": "2007-12-28",
+      "rate": 27,
+      "verified": true
+    },
+    {
+      "from": "2009-04-09",
+      "rate": 20,
+      "verified": true
+    },
+    {
+      "from": "2009-06-12",
+      "rate": 19,
+      "verified": true
+    },
+    {
+      "from": "2009-12-22",
+      "rate": 16,
+      "verified": true
+    },
+    {
+      "from": "2010-12-30",
+      "rate": 15,
+      "verified": true
+    },
+    {
+      "from": "2011-12-29",
+      "rate": 17.75,
+      "verified": true
+    },
+    {
+      "from": "2012-06-19",
+      "rate": 16.5,
+      "verified": true
+    },
+    {
+      "from": "2012-12-20",
+      "rate": 13.75,
+      "verified": true
+    },
+    {
+      "from": "2013-06-21",
+      "rate": 11,
+      "verified": true
+    },
+    {
+      "from": "2013-12-27",
+      "rate": 11.75,
+      "verified": true
+    },
+    {
+      "from": "2014-12-14",
+      "rate": 10.5,
+      "verified": true
+    },
+    {
+      "from": "2016-12-31",
+      "rate": 9.75,
+      "verified": true
+    },
+    {
+      "from": "2018-06-29",
+      "rate": 19.5,
+      "verified": true
+    },
+    {
+      "from": "2019-10-11",
+      "rate": 18.25,
+      "verified": true
+    },
+    {
+      "from": "2019-12-21",
+      "rate": 13.75,
+      "verified": true
+    },
+    {
+      "from": "2020-06-13",
+      "rate": 10,
+      "verified": true
+    },
+    {
+      "from": "2020-12-19",
+      "rate": 16.75,
+      "verified": true
+    },
+    {
+      "from": "2021-12-31",
+      "rate": 15.75,
+      "verified": true
+    },
+    {
+      "from": "2022-12-31",
+      "rate": 10.75,
+      "verified": true
+    },
+    {
+      "from": "2023-06-24",
+      "rate": 16.75,
+      "verified": true
+    },
+    {
+      "from": "2023-09-01",
+      "rate": 26.75,
+      "verified": true
+    },
+    {
+      "from": "2023-09-28",
+      "rate": 31.75,
+      "verified": true
+    },
+    {
+      "from": "2023-11-01",
+      "rate": 36.75,
+      "verified": true
+    },
+    {
+      "from": "2023-12-01",
+      "rate": 41.75,
+      "verified": true
+    },
+    {
+      "from": "2023-12-23",
+      "rate": 44.25,
+      "verified": true
+    },
+    {
+      "from": "2024-04-01",
+      "rate": 51.75,
+      "verified": true
+    },
+    {
+      "from": "2024-12-28",
+      "rate": 49.25,
+      "verified": true
+    },
+    {
+      "from": "2025-03-08",
+      "rate": 44.25,
+      "verified": true
+    },
+    {
+      "from": "2025-09-17",
+      "rate": 42.25,
+      "verified": true
+    },
+    {
+      "from": "2025-12-20",
+      "rate": 39.75,
+      "verified": true
+    }
+  ],
+  "version": "202611281249",
+  "updatedAt": "2026-11-28T12:49:35+03:00",
+  "checkedAt": "2026-11-28T12:49:35+03:00"
+}

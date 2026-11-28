@@ -1,0 +1,136 @@
+{
+  "id": "arabuluculuk",
+  "kind": "param",
+  "title": "Arabuluculuk Asgari Ücret Tarifesi",
+  "version": "202611281200",
+  "updatedAt": "2026-11-28T12:00:00+03:00",
+  "source": "2026 Yılı Arabuluculuk Asgari Ücret Tarifesi (RG 26.12.2025, 33119)",
+  "nextExpectedUpdate": "2027-01-01",
+  "sourceUrl": "https://medya.barobirlik.org.tr/BaroWebSite/uploads/20/2026_arabuluculuk.pdf",
+  "periods": [
+    {
+      "from": "2026-01-01",
+      "value": {
+        "saatlik": {
+          "aile": [
+            1000,
+            2200,
+            2300,
+            2400
+          ],
+          "ticari": [
+            1500,
+            3200,
+            3300,
+            3400
+          ],
+          "isci": [
+            1130,
+            2460,
+            2560,
+            2660
+          ],
+          "tuketici": [
+            1000,
+            2200,
+            2300,
+            2400
+          ],
+          "kira": [
+            1170,
+            2540,
+            2640,
+            2740
+          ],
+          "ortaklik": [
+            1170,
+            2540,
+            2640,
+            2740
+          ],
+          "diger": [
+            1000,
+            2200,
+            2300,
+            2400
+          ]
+        },
+        "nispiTek": [
+          {
+            "upTo": 600000,
+            "rate": 6
+          },
+          {
+            "upTo": 1560000,
+            "rate": 5
+          },
+          {
+            "upTo": 3120000,
+            "rate": 4
+          },
+          {
+            "upTo": 6240000,
+            "rate": 3
+          },
+          {
+            "upTo": 15600000,
+            "rate": 2
+          },
+          {
+            "upTo": 28080000,
+            "rate": 1.5
+          },
+          {
+            "upTo": 53040000,
+            "rate": 1
+          },
+          {
+            "upTo": null,
+            "rate": 0.5
+          }
+        ],
+        "nispiCok": [
+          {
+            "upTo": 600000,
+            "rate": 9
+          },
+          {
+            "upTo": 1560000,
+            "rate": 7.5
+          },
+          {
+            "upTo": 3120000,
+            "rate": 6
+          },
+          {
+            "upTo": 6240000,
+            "rate": 4.5
+          },
+          {
+            "upTo": 15600000,
+            "rate": 3
+          },
+          {
+            "upTo": 28080000,
+            "rate": 2.5
+          },
+          {
+            "upTo": 53040000,
+            "rate": 1.5
+          },
+          {
+            "upTo": null,
+            "rate": 1
+          }
+        ],
+        "asgariAnlasma": 9000,
+        "asgariTicariOrtaklik": 13000,
+        "seriTicari": 7500,
+        "seriDiger": 6000,
+        "davaSartiAnlasmamaSaat": 2
+      },
+      "verified": true,
+      "to": "2026-12-31"
+    }
+  ]
+}

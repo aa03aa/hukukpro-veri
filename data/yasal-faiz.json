@@ -1,0 +1,61 @@
+{
+  "id": "yasal-faiz",
+  "kind": "rate",
+  "title": "Kanuni (yasal) faiz oranı — 3095 s. K. m.1",
+  "version": "202611281200",
+  "updatedAt": "2026-11-28T12:00:00+03:00",
+  "source": "3095 sayılı Kanun; 7589 sayılı Kanun m.10; Cumhurbaşkanı Kararları. Teyit: Ulaştırma ve Altyapı Bakanlığı 'Kanuni ve Temerrüt Faiz Oranları' tablosu (09.09.2026)",
+  "sourceUrl": "https://www.uab.gov.tr/media/ky3l5c2s/kanuni-ve-temerrut-faiz-oranlari-20260909.pdf",
+  "nextExpectedUpdate": "2027-01-01",
+  "notes": "7589 sayılı Kanun ile kanuni faiz, TCMB'nin bir önceki yıl sonu reeskont oranının %80'i olarak belirlenmektedir (2026 için 38,75 × 0,80 = 31). Güncelleyici, yıl sonu reeskont oranından 1 Ocak geçerlilikli yeni oranı türetir ve teyit bekleyen kayıt olarak işaretler.",
+  "periods": [
+    {
+      "from": "1984-01-01",
+      "rate": 30,
+      "verified": false
+    },
+    {
+      "from": "1997-04-25",
+      "rate": 50,
+      "verified": false
+    },
+    {
+      "from": "2000-01-01",
+      "rate": 60,
+      "verified": false
+    },
+    {
+      "from": "2002-01-01",
+      "rate": 55,
+      "verified": false
+    },
+    {
+      "from": "2003-01-01",
+      "rate": 43,
+      "verified": false
+    },
+    {
+      "from": "2004-01-01",
+      "rate": 12,
+      "verified": false
+    },
+    {
+      "from": "2006-01-01",
+      "rate": 9,
+      "verified": true
+    },
+    {
+      "from": "2024-06-01",
+      "rate": 24,
+      "verified": true,
+      "source": "8485 sayılı Cumhurbaşkanı Kararı"
+    },
+    {
+      "from": "2026-07-31",
+      "rate": 31,
+      "verified": true,
+      "source": "7589 sayılı Kanun m.10 (Reeskont %38,75 × 0,80)"
+    }
+  ],
+  "hasUnverified": true
+}

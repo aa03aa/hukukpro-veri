@@ -1,0 +1,22 @@
+{
+  "id": "bordro-oranlari",
+  "kind": "param",
+  "title": "Bordro kesinti oranları",
+  "version": "202611281200",
+  "updatedAt": "2026-11-28T12:00:00+03:00",
+  "source": "5510 s. K. m.81-82; 4447 s. K.; 488 s. Damga Vergisi K. (1) s. tablo IV-1-b",
+  "nextExpectedUpdate": "2027-01-01",
+  "notes": "sgkTavanKat: prime esas kazanç üst sınırının asgari ücrete oranı.",
+  "periods": [
+    {
+      "from": "2020-01-01",
+      "value": {
+        "sgkIsci": 14,
+        "issizlikIsci": 1,
+        "damgaBinde": 7.59,
+        "sgkTavanKat": 7.5
+      },
+      "verified": true
+    }
+  ]
+}
