@@ -1,0 +1,59 @@
+name: Veri güncelleme
+
+# Günde üç kez (TSİ 09:00, 15:45 — TCMB kur bülteni sonrası, 23:00) resmi kaynakları kontrol eder.
+# Değişiklik varsa veriyi sürümler, eski sürümü data/history altına arşivler, changelog'a yazar ve commit atar.
+# GitHub Pages bu depoyu yayımlar; HukukPro uygulamaları açılışta data/manifest.json'u okuyup yeni sürümü indirir.
+on:
+  schedule:
+    - cron: '0 6 * * *'
+    - cron: '45 12 * * 1-5'
+    - cron: '0 20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: veri-guncelle
+  cancel-in-progress: false
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Resmi kaynaklardan veri çek (TCMB, TÜİK, mevzuat.gov.tr, Resmî Gazete)
+        id: update
+        run: node scripts/update-data.mjs --strict
+        continue-on-error: true
+        env:
+          EVDS_API_KEY: ${{ secrets.EVDS_API_KEY }}
+      - name: Değişiklik varsa commit at
+        run: |
+          if [ -n "$(git status --porcelain data)" ]; then
+            git config user.name "hukukpro-veri-botu"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data
+            git commit -m "veri: otomatik güncelleme $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
+      - name: Eskimiş veri, kaynak hatası veya Resmî Gazete'de yeni tarife için uyarı kaydı
+        if: steps.update.outcome == 'failure' || hashFiles('data/alerts.json') != ''
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const alerts = JSON.parse(fs.readFileSync('data/alerts.json', 'utf8')).alerts.filter(a => a.status === 'bekliyor');
+            const failed = '${{ steps.update.outcome }}' === 'failure';
+            if (!failed && !alerts.length) return;
+            const title = 'Veri güncelleme uyarısı';
+            const open = await github.rest.issues.listForRepo({ ...context.repo, state: 'open' });
+            if (open.data.some(i => i.title === title)) return;
+            const lines = [];
+            if (failed) lines.push(`Otomatik güncelleme hata veya eskimiş veri bildirdi: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`);
+            for (const a of alerts) lines.push(`- Resmî Gazete ${a.date}: [${a.title}](${a.url}) → işlenmesi gereken veri: \`${a.dataset}\``);
+            await github.rest.issues.create({ ...context.repo, title, body: lines.join('\n') });
