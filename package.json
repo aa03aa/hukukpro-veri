@@ -1,0 +1,12 @@
+{
+  "name": "hukukpro-veri",
+  "private": true,
+  "type": "module",
+  "description": "HukukPro uygulamasının resmi kaynaklardan otomatik güncellenen verileri",
+  "scripts": {
+    "guncelle": "node scripts/update-data.mjs --strict"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
