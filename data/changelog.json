@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "id": "kanun-iik",
+      "title": "İcra ve İflas Kanunu (2004 sayılı)",
+      "from": "202611281809",
+      "to": "202611302127",
+      "at": "2026-11-30T21:27:04+03:00",
+      "changes": [
+        "Madde 104 değişti",
+        "Madde 353 değişti",
+        "Madde 363 değişti",
+        "Madde Geçici 1 değişti",
+        "Madde Geçici 2 değişti",
+        "Madde Geçici 3 değişti",
+        "Madde Geçici 4 değişti",
+        "Madde Geçici 5 değişti",
+        "Madde Geçici 6 değişti",
+        "Madde Geçici 1 değişti",
+        "Madde 104 değişti"
+      ]
+    },
+    {
+      "id": "doviz",
+      "title": "TCMB gösterge döviz kurları (günlük)",
+      "from": "202611281250",
+      "to": "202611302127",
+      "at": "2026-11-30T21:27:03+03:00",
+      "changes": [
+        "1 yeni kur günü (2026-11-30 … 2026-11-30)"
+      ]
+    },
+    {
       "id": "aaut",
       "title": "Avukatlık Asgari Ücret Tarifesi (AAÜT)",
       "from": "202611281200",
