@@ -5,7 +5,7 @@
   "source": "Mevzuat Bilgi Sistemi (mevzuat.gov.tr) — Cumhurbaşkanlığı İdari İşler Başkanlığı",
   "sourceUrl": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=2004&MevzuatTur=1&MevzuatTertip=3",
   "notes": "Değişiklik notları metinde parantez içinde korunmuştur. Resmi metin için kaynağa bakınız.",
-  "nextExpectedUpdate": "2026-12-31",
+  "nextExpectedUpdate": "2027-01-01",
   "maddeler": [
     {
       "no": "1",
@@ -2974,5 +2974,5 @@
   ],
   "version": "202611302127",
   "updatedAt": "2026-11-30T21:27:04+03:00",
-  "checkedAt": "2026-11-30T21:27:04+03:00"
+  "checkedAt": "2026-12-01T06:10:38+03:00"
 }
