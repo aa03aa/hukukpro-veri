@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "id": "doviz",
+      "title": "TCMB gösterge döviz kurları (günlük)",
+      "from": "202611302127",
+      "to": "202612020418",
+      "at": "2026-12-02T04:18:13+03:00",
+      "changes": [
+        "1 yeni kur günü (2026-12-01 … 2026-12-01)"
+      ]
+    },
+    {
       "id": "kanun-iik",
       "title": "İcra ve İflas Kanunu (2004 sayılı)",
       "from": "202611281809",
