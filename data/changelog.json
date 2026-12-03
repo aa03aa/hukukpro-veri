@@ -3,6 +3,36 @@
     {
       "id": "doviz",
       "title": "TCMB gösterge döviz kurları (günlük)",
+      "from": "202612021850",
+      "to": "202612031819",
+      "at": "2026-12-03T18:19:07+03:00",
+      "changes": [
+        "1 yeni kur günü (2026-12-03 … 2026-12-03)"
+      ]
+    },
+    {
+      "id": "ufe",
+      "title": "Yİ-ÜFE / ÜFE (Üretici Fiyat Endeksi, 2003=100) — aylık ve yıllık % değişim",
+      "from": "202611281251",
+      "to": "202612031819",
+      "at": "2026-12-03T18:19:03+03:00",
+      "changes": [
+        "Yİ-ÜFE 2026-11 eklendi: aylık %1.31, yıllık %28"
+      ]
+    },
+    {
+      "id": "tufe",
+      "title": "TÜFE (Tüketici Fiyat Endeksi) — aylık ve yıllık % değişim",
+      "from": "202611281251",
+      "to": "202612031819",
+      "at": "2026-12-03T18:19:03+03:00",
+      "changes": [
+        "TÜFE 2026-11 eklendi: aylık %1.11, yıllık %30.08"
+      ]
+    },
+    {
+      "id": "doviz",
+      "title": "TCMB gösterge döviz kurları (günlük)",
       "from": "202612020418",
       "to": "202612021850",
       "at": "2026-12-02T18:50:21+03:00",
