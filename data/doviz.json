@@ -5,7 +5,7 @@
   "source": "TCMB — Türkiye Cumhuriyet Merkez Bankası Kurları (15:30 bülteni)",
   "sourceUrl": "https://www.tcmb.gov.tr/kurlar/today.xml",
   "notes": "Bülten tarihi, kurların ilan edildiği gündür; ertesi iş günü işlemlerinde kullanılır. Hafta sonu ve tatillerde son iş günü kuru geçerlidir.",
-  "nextExpectedUpdate": "2026-12-03",
+  "nextExpectedUpdate": "2026-12-04",
   "days": {
     "2024-01-02": {
       "USD": {
@@ -72410,5 +72410,5 @@
   },
   "version": "202612021850",
   "updatedAt": "2026-12-02T18:50:21+03:00",
-  "checkedAt": "2026-12-02T18:50:21+03:00"
+  "checkedAt": "2026-12-03T09:19:51+03:00"
 }
