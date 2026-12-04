@@ -4,7 +4,7 @@
   "kind": "rate",
   "source": "TCMB — Reeskont ve Avans Faiz Oranları",
   "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Temel+Faaliyetler/Para+Politikasi/Reeskont+ve+Avans+Faiz+Oranlari",
-  "nextExpectedUpdate": "2026-12-11",
+  "nextExpectedUpdate": "2026-12-12",
   "periods": [
     {
       "from": "1990-01-01",
@@ -264,5 +264,5 @@
   ],
   "version": "202611281249",
   "updatedAt": "2026-11-28T12:49:35+03:00",
-  "checkedAt": "2026-12-04T17:22:03+03:00"
+  "checkedAt": "2026-12-05T00:11:52+03:00"
 }
