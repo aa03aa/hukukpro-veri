@@ -3,6 +3,16 @@
     {
       "id": "doviz",
       "title": "TCMB gösterge döviz kurları (günlük)",
+      "from": "202612041722",
+      "to": "202612072132",
+      "at": "2026-12-07T21:32:17+03:00",
+      "changes": [
+        "1 yeni kur günü (2026-12-07 … 2026-12-07)"
+      ]
+    },
+    {
+      "id": "doviz",
+      "title": "TCMB gösterge döviz kurları (günlük)",
       "from": "202612031819",
       "to": "202612041722",
       "at": "2026-12-04T17:22:07+03:00",
