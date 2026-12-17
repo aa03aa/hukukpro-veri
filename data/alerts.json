@@ -1,6 +1,13 @@
 {
-  "lastScanned": "2026-12-17",
+  "lastScanned": "2026-12-18",
   "alerts": [
+    {
+      "date": "2026-12-18",
+      "title": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm",
+      "dataset": "gelir-vergisi",
+      "status": "bekliyor"
+    },
     {
       "date": "2026-11-03",
       "title": "Avukatlık Asgari Ücret Tarifesi",
