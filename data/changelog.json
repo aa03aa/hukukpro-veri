@@ -1,6 +1,26 @@
 {
   "entries": [
     {
+      "id": "reeskont",
+      "title": "TCMB reeskont (iskonto) faiz oranı",
+      "from": "202611281249",
+      "to": "202612171525",
+      "at": "2026-12-17T15:25:59+03:00",
+      "changes": [
+        "Reeskont: 2026-12-17 itibarıyla yeni değer 36.75"
+      ]
+    },
+    {
+      "id": "avans-faizi",
+      "title": "TCMB avans faiz oranı (ticari işlerde temerrüt faizi — 3095 s. K. m.2/2)",
+      "from": "202611281249",
+      "to": "202612171525",
+      "at": "2026-12-17T15:25:59+03:00",
+      "changes": [
+        "Avans faizi: 2026-12-17 itibarıyla yeni değer 37.75"
+      ]
+    },
+    {
       "id": "doviz",
       "title": "TCMB gösterge döviz kurları (günlük)",
       "from": "202612151751",
