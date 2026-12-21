@@ -462,6 +462,12 @@ async function updateMevduat() {
   const keys = Object.keys(series);
   if (keys.length < 6) throw new Error(`mevduat: beklenen seriler bulunamadı (${keys.join(', ')}), YAZILMADI`);
   for (const [k, ps] of Object.entries(series)) for (const p of ps) if (!(p.rate >= 0 && p.rate < 200)) throw new Error(`mevduat ${k} ${p.from} oranı makul değil`);
+  // EVDS'nin vermediği eski dönemler (UYAP tablolarından) korunur
+  const onceki = await readJSON(path.join(DATA, 'mevduat-faizi.json'));
+  for (const [k, eski] of Object.entries(onceki?.series ?? {})) {
+    const ilk = series[k]?.[0]?.from ?? '9999';
+    series[k] = [...eski.filter((p) => p.from < ilk), ...(series[k] ?? [])];
+  }
   const ds = {
     id: 'mevduat-faizi',
     kind: 'mevduat',

@@ -1,6 +1,36 @@
 {
   "entries": [
     {
+      "id": "yasal-faiz",
+      "title": "Kanuni (yasal) faiz oranı — 3095 s. K. m.1",
+      "from": "202611281200",
+      "to": "202612220104",
+      "at": "2026-12-22T01:04:15+03:00",
+      "changes": [
+        "2006 öncesi oran dönemleri UYAP adi kanuni faiz tablosuna göre düzeltildi"
+      ]
+    },
+    {
+      "id": "ttk-1530",
+      "title": "Geç ödemelerde temerrüt faizi — TTK m.1530/7",
+      "from": null,
+      "to": "202612220104",
+      "at": "2026-12-22T01:04:15+03:00",
+      "changes": [
+        "İlk yükleme (UYAP tabloları)"
+      ]
+    },
+    {
+      "id": "mevduat-faizi",
+      "title": "Bankalarca ve kamu bankalarınca mevduatlara uygulanan azami faiz oranları",
+      "from": null,
+      "to": "202612220104",
+      "at": "2026-12-22T01:04:15+03:00",
+      "changes": [
+        "İlk yükleme (UYAP tabloları)"
+      ]
+    },
+    {
       "id": "doviz",
       "title": "TCMB gösterge döviz kurları (günlük)",
       "from": "202612182053",

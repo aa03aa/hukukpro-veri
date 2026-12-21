@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T00:18:05+03:00",
+  "generatedAt": "2026-12-22T01:04:15+03:00",
   "datasets": [
     {
       "id": "aaut",
@@ -179,6 +179,22 @@
       "source": "Hazine ve Maliye Bakanlığı Mali ve Sosyal Haklar Genelgeleri"
     },
     {
+      "id": "mevduat-faizi",
+      "title": "Bankalarca ve kamu bankalarınca mevduatlara uygulanan azami faiz oranları",
+      "kind": "mevduat",
+      "file": "mevduat-faizi.json",
+      "version": "202612220104",
+      "hash": "2bb64f6fcab9f84f",
+      "bytes": 250386,
+      "updatedAt": "2026-12-22T01:04:15+03:00",
+      "checkedAt": "2026-12-22T01:04:15+03:00",
+      "nextExpectedUpdate": "2027-01-31",
+      "stale": false,
+      "unverified": false,
+      "pendingOfficial": false,
+      "source": "UYAP mevduat faizi tabloları (TCMB verisi)"
+    },
+    {
       "id": "reeskont",
       "title": "TCMB reeskont (iskonto) faiz oranı",
       "kind": "rate",
@@ -209,6 +225,22 @@
       "unverified": true,
       "pendingOfficial": false,
       "source": "2429 sayılı Ulusal Bayram ve Genel Tatiller Hakkında Kanun; Diyanet takvimi"
+    },
+    {
+      "id": "ttk-1530",
+      "title": "Geç ödemelerde temerrüt faizi — TTK m.1530/7",
+      "kind": "rate",
+      "file": "ttk-1530.json",
+      "version": "202612220104",
+      "hash": "995263650edd576d",
+      "bytes": 1682,
+      "updatedAt": "2026-12-22T01:04:15+03:00",
+      "checkedAt": "2026-12-22T01:04:15+03:00",
+      "nextExpectedUpdate": "2027-01-05",
+      "stale": false,
+      "unverified": false,
+      "pendingOfficial": false,
+      "source": "UYAP TTK 1530 temerrüt faizi tablosu (TCMB yıllık tebliğleri)"
     },
     {
       "id": "tufe",
@@ -247,16 +279,16 @@
       "title": "Kanuni (yasal) faiz oranı — 3095 s. K. m.1",
       "kind": "rate",
       "file": "yasal-faiz.json",
-      "version": "202611281200",
-      "hash": "339cd74ae595995c",
-      "bytes": 1777,
-      "updatedAt": "2026-11-28T12:00:00+03:00",
+      "version": "202612220104",
+      "hash": "2c91bdf34b38c157",
+      "bytes": 2012,
+      "updatedAt": "2026-12-22T01:04:15+03:00",
       "checkedAt": null,
       "nextExpectedUpdate": "2027-01-01",
       "stale": false,
-      "unverified": true,
+      "unverified": false,
       "pendingOfficial": false,
-      "source": "3095 sayılı Kanun; 7589 sayılı Kanun m.10; Cumhurbaşkanı Kararları. Teyit: Ulaştırma ve Altyapı Bakanlığı 'Kanuni ve Temerrüt Faiz Oranları' tablosu (09.09.2026)"
+      "source": "3095 sayılı Kanun; 7589 sayılı Kanun m.10; Cumhurbaşkanı Kararları. Teyit: Ulaştırma ve Altyapı Bakanlığı 'Kanuni ve Temerrüt Faiz Oranları' tablosu (09.09.2026). 2006 öncesi dönemler: UYAP adi kanuni faiz tablosu"
     }
   ],
   "alerts": [

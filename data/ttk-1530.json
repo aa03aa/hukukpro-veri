@@ -1,0 +1,83 @@
+{
+  "id": "ttk-1530",
+  "kind": "rate",
+  "title": "Geç ödemelerde temerrüt faizi — TTK m.1530/7",
+  "version": "202612220104",
+  "updatedAt": "2026-12-22T01:04:15+03:00",
+  "checkedAt": "2026-12-22T01:04:15+03:00",
+  "source": "UYAP TTK 1530 temerrüt faizi tablosu (TCMB yıllık tebliğleri)",
+  "nextExpectedUpdate": "2027-01-05",
+  "notes": "Mal ve hizmet tedarikinde geç ödemeye uygulanan oran; her yıl ocak ayında TCMB tarafından ilan edilir. Otomatik güncellenmez.",
+  "periods": [
+    {
+      "from": "2013-01-01",
+      "rate": 15,
+      "verified": true
+    },
+    {
+      "from": "2014-01-01",
+      "rate": 12.75,
+      "verified": true
+    },
+    {
+      "from": "2015-01-01",
+      "rate": 11.5,
+      "verified": true
+    },
+    {
+      "from": "2016-01-01",
+      "rate": 11.5,
+      "verified": true
+    },
+    {
+      "from": "2017-01-01",
+      "rate": 10.75,
+      "verified": true
+    },
+    {
+      "from": "2018-01-01",
+      "rate": 10.75,
+      "verified": true
+    },
+    {
+      "from": "2019-01-01",
+      "rate": 21.25,
+      "verified": true
+    },
+    {
+      "from": "2020-01-01",
+      "rate": 15,
+      "verified": true
+    },
+    {
+      "from": "2021-01-01",
+      "rate": 18.25,
+      "verified": true
+    },
+    {
+      "from": "2022-01-01",
+      "rate": 17.25,
+      "verified": true
+    },
+    {
+      "from": "2023-01-01",
+      "rate": 11.75,
+      "verified": true
+    },
+    {
+      "from": "2024-01-01",
+      "rate": 48,
+      "verified": true
+    },
+    {
+      "from": "2025-01-01",
+      "rate": 53.25,
+      "verified": true
+    },
+    {
+      "from": "2026-01-01",
+      "rate": 43,
+      "verified": true
+    }
+  ]
+}
