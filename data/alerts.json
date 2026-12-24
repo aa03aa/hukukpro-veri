@@ -1,6 +1,13 @@
 {
-  "lastScanned": "2026-12-24",
+  "lastScanned": "2026-12-25",
   "alerts": [
+    {
+      "date": "2026-12-25",
+      "title": "Asgari Ücret Tespit Komisyonu Kararı",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261225-6-1.pdf",
+      "dataset": "asgari-ucret",
+      "status": "bekliyor"
+    },
     {
       "date": "2026-12-18",
       "title": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336)",
