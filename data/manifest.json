@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T22:00:28+03:00",
+  "generatedAt": "2026-12-26T02:36:19+03:00",
   "datasets": [
     {
       "id": "aaut",
@@ -59,8 +59,8 @@
       "hash": "70e74673451ce922",
       "bytes": 5007,
       "updatedAt": "2026-12-17T15:25:59+03:00",
-      "checkedAt": "2026-12-25T21:59:48+03:00",
-      "nextExpectedUpdate": "2027-01-01",
+      "checkedAt": "2026-12-26T02:36:14+03:00",
+      "nextExpectedUpdate": "2027-01-02",
       "stale": false,
       "unverified": false,
       "pendingOfficial": false,
@@ -91,8 +91,8 @@
       "hash": "71e110b21c4bf50d",
       "bytes": 1358430,
       "updatedAt": "2026-12-25T16:06:44+03:00",
-      "checkedAt": "2026-12-25T21:59:50+03:00",
-      "nextExpectedUpdate": "2026-12-26",
+      "checkedAt": "2026-12-26T02:36:15+03:00",
+      "nextExpectedUpdate": "2026-12-27",
       "stale": false,
       "unverified": false,
       "pendingOfficial": false,
@@ -127,7 +127,7 @@
       "nextExpectedUpdate": "2027-01-01",
       "stale": false,
       "unverified": true,
-      "pendingOfficial": false,
+      "pendingOfficial": true,
       "source": "HMK Gider Avansı Tarifesi; Bilirkişilik Asgari Ücret Tarifesi (2026)"
     },
     {
@@ -155,8 +155,8 @@
       "hash": "fd19be3302bad61d",
       "bytes": 491007,
       "updatedAt": "2026-11-30T21:27:04+03:00",
-      "checkedAt": "2026-12-25T16:06:46+03:00",
-      "nextExpectedUpdate": "2027-01-25",
+      "checkedAt": "2026-12-26T02:36:17+03:00",
+      "nextExpectedUpdate": "2027-01-26",
       "stale": false,
       "unverified": false,
       "pendingOfficial": false,
@@ -203,8 +203,8 @@
       "hash": "d99b2c2f75d44abb",
       "bytes": 4789,
       "updatedAt": "2026-12-17T15:25:59+03:00",
-      "checkedAt": "2026-12-25T21:59:48+03:00",
-      "nextExpectedUpdate": "2027-01-01",
+      "checkedAt": "2026-12-26T02:36:14+03:00",
+      "nextExpectedUpdate": "2027-01-02",
       "stale": false,
       "unverified": false,
       "pendingOfficial": false,
@@ -251,7 +251,7 @@
       "hash": "41f2ac46a31f032b",
       "bytes": 15711,
       "updatedAt": "2026-12-03T18:19:03+03:00",
-      "checkedAt": "2026-12-25T21:59:48+03:00",
+      "checkedAt": "2026-12-26T02:36:13+03:00",
       "nextExpectedUpdate": "2027-01-03",
       "stale": false,
       "unverified": false,
@@ -267,7 +267,7 @@
       "hash": "39caae27d1d4108f",
       "bytes": 17216,
       "updatedAt": "2026-12-03T18:19:03+03:00",
-      "checkedAt": "2026-12-25T21:59:48+03:00",
+      "checkedAt": "2026-12-26T02:36:14+03:00",
       "nextExpectedUpdate": "2027-01-03",
       "stale": false,
       "unverified": false,
@@ -292,6 +292,20 @@
     }
   ],
   "alerts": [
+    {
+      "date": "2026-12-26",
+      "title": "2027 Yılı Bilirkişilik Asgari Ücret Tarifesi",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-6.htm",
+      "dataset": "gider-avansi",
+      "status": "bekliyor"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Hukuk Muhakemeleri Kanunu Gider Avansı Tarifesi",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-7.htm",
+      "dataset": "gider-avansi",
+      "status": "bekliyor"
+    },
     {
       "date": "2026-12-25",
       "title": "Asgari Ücret Tespit Komisyonu Kararı",

@@ -1,6 +1,20 @@
 {
-  "lastScanned": "2026-12-25",
+  "lastScanned": "2026-12-26",
   "alerts": [
+    {
+      "date": "2026-12-26",
+      "title": "2027 Yılı Bilirkişilik Asgari Ücret Tarifesi",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-6.htm",
+      "dataset": "gider-avansi",
+      "status": "bekliyor"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "Hukuk Muhakemeleri Kanunu Gider Avansı Tarifesi",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261226-7.htm",
+      "dataset": "gider-avansi",
+      "status": "bekliyor"
+    },
     {
       "date": "2026-12-25",
       "title": "Asgari Ücret Tespit Komisyonu Kararı",
