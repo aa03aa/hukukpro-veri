@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T02:09:58+03:00",
+  "generatedAt": "2026-12-27T15:43:39+03:00",
   "datasets": [
     {
       "id": "aaut",
@@ -91,7 +91,7 @@
       "hash": "71e110b21c4bf50d",
       "bytes": 1358430,
       "updatedAt": "2026-12-25T16:06:44+03:00",
-      "checkedAt": "2026-12-27T02:09:54+03:00",
+      "checkedAt": "2026-12-27T15:43:37+03:00",
       "nextExpectedUpdate": "2026-12-28",
       "stale": false,
       "unverified": false,
@@ -155,7 +155,7 @@
       "hash": "fd19be3302bad61d",
       "bytes": 491007,
       "updatedAt": "2026-11-30T21:27:04+03:00",
-      "checkedAt": "2026-12-27T02:09:56+03:00",
+      "checkedAt": "2026-12-27T15:43:39+03:00",
       "nextExpectedUpdate": "2027-01-27",
       "stale": false,
       "unverified": false,
