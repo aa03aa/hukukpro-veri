@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-28T18:39:22+03:00",
+  "generatedAt": "2026-12-29T01:58:28+03:00",
   "datasets": [
     {
       "id": "aaut",
@@ -31,7 +31,7 @@
       "nextExpectedUpdate": "2027-01-01",
       "stale": false,
       "unverified": false,
-      "pendingOfficial": false,
+      "pendingOfficial": true,
       "source": "2026 Yılı Arabuluculuk Asgari Ücret Tarifesi (RG 26.12.2025, 33119)"
     },
     {
@@ -59,8 +59,8 @@
       "hash": "70e74673451ce922",
       "bytes": 5007,
       "updatedAt": "2026-12-17T15:25:59+03:00",
-      "checkedAt": "2026-12-28T18:39:18+03:00",
-      "nextExpectedUpdate": "2027-01-04",
+      "checkedAt": "2026-12-29T01:58:25+03:00",
+      "nextExpectedUpdate": "2027-01-05",
       "stale": false,
       "unverified": false,
       "pendingOfficial": false,
@@ -91,8 +91,8 @@
       "hash": "0d709b42e6f19ae4",
       "bytes": 1360267,
       "updatedAt": "2026-12-28T18:39:19+03:00",
-      "checkedAt": "2026-12-28T18:39:19+03:00",
-      "nextExpectedUpdate": "2026-12-29",
+      "checkedAt": "2026-12-29T01:58:25+03:00",
+      "nextExpectedUpdate": "2026-12-30",
       "stale": false,
       "unverified": false,
       "pendingOfficial": false,
@@ -155,8 +155,8 @@
       "hash": "fd19be3302bad61d",
       "bytes": 491007,
       "updatedAt": "2026-11-30T21:27:04+03:00",
-      "checkedAt": "2026-12-28T18:39:22+03:00",
-      "nextExpectedUpdate": "2027-01-28",
+      "checkedAt": "2026-12-29T01:58:27+03:00",
+      "nextExpectedUpdate": "2027-01-29",
       "stale": false,
       "unverified": false,
       "pendingOfficial": false,
@@ -203,8 +203,8 @@
       "hash": "d99b2c2f75d44abb",
       "bytes": 4789,
       "updatedAt": "2026-12-17T15:25:59+03:00",
-      "checkedAt": "2026-12-28T18:39:18+03:00",
-      "nextExpectedUpdate": "2027-01-04",
+      "checkedAt": "2026-12-29T01:58:25+03:00",
+      "nextExpectedUpdate": "2027-01-05",
       "stale": false,
       "unverified": false,
       "pendingOfficial": false,
@@ -251,7 +251,7 @@
       "hash": "41f2ac46a31f032b",
       "bytes": 15711,
       "updatedAt": "2026-12-03T18:19:03+03:00",
-      "checkedAt": "2026-12-28T18:39:18+03:00",
+      "checkedAt": "2026-12-29T01:58:24+03:00",
       "nextExpectedUpdate": "2027-01-03",
       "stale": false,
       "unverified": false,
@@ -267,7 +267,7 @@
       "hash": "39caae27d1d4108f",
       "bytes": 17216,
       "updatedAt": "2026-12-03T18:19:03+03:00",
-      "checkedAt": "2026-12-28T18:39:18+03:00",
+      "checkedAt": "2026-12-29T01:58:24+03:00",
       "nextExpectedUpdate": "2027-01-03",
       "stale": false,
       "unverified": false,
@@ -292,6 +292,13 @@
     }
   ],
   "alerts": [
+    {
+      "date": "2026-12-29",
+      "title": "2027 Yılı Arabuluculuk Asgari Ücret Tarifesi",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261229-4.htm",
+      "dataset": "arabuluculuk",
+      "status": "bekliyor"
+    },
     {
       "date": "2026-12-26",
       "title": "2027 Yılı Bilirkişilik Asgari Ücret Tarifesi",
