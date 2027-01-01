@@ -1,6 +1,16 @@
 {
   "entries": [
     {
+      "id": "yasal-faiz",
+      "title": "Kanuni (yasal) faiz oranı — 3095 s. K. m.1",
+      "from": "202612220104",
+      "to": "202701010359",
+      "at": "2027-01-01T03:59:14+03:00",
+      "changes": [
+        "Kanuni faiz: 2027-01-01 itibarıyla yeni değer 29.4"
+      ]
+    },
+    {
       "id": "doviz",
       "title": "TCMB gösterge döviz kurları (günlük)",
       "from": "202612301642",
